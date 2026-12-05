@@ -1,4 +1,4 @@
-<img width="904" height="506" alt="Screenshot 2026-12-05 120119" src="https://github.com/user-attachments/assets/9df0da0c-05d6-4aaf-adf7-43b0b9a5c279" /># Employee Management System - Spring Boot
+# Employee Management System - Spring Boot
 
 ## Overview
 
