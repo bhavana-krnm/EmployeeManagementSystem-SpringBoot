@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Employee Management System</h1>
+
+    <form id="employeeForm">
+
+        <input type="number" id="employeeId" placeholder="Employee ID" required>
+
+        <input type="text" id="employeeName" placeholder="Employee Name" required>
+
+        <input type="email" id="email" placeholder="Email" required>
+
+        <input type="text" id="designation" placeholder="Designation" required>
+
+        <input type="text" id="department" placeholder="Department" required>
+
+        <input type="number" id="salary" placeholder="Salary" required>
+
+        <input type="date" id="joiningDate" required>
+
+        <button type="submit">Add Employee</button>
+
+    </form>
+
+    <br>
+
+    <button type="button" onclick="updateEmployee()">
+        Update Employee
+    </button>
+
+    <button type="button" onclick="loadEmployees()">
+        Get All Employees
+    </button>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Designation</th>
+                <th>Department</th>
+                <th>Salary</th>
+                <th>Joining Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="employeeTable">
+
+        </tbody>
+
+    </table>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
